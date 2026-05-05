@@ -8,7 +8,8 @@ import { RouterOutlet } from '@angular/router';
   template: `
     <h1>Welcome to {{title}}!</h1>
 
-    <h2>enjoy your flight</h2>
+    <h2>enjoy your flight with us </h2>
+   
 
     <router-outlet />
   `,
