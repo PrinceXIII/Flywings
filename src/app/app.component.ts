@@ -8,7 +8,7 @@ import { RouterOutlet } from '@angular/router';
   imports: [RouterOutlet,ButtonModule ],
   template: `
     <h1>Welcome to {{title}}!</h1>
-    <p class="text-blue-600">hello</p>
+    <p class="text-blue-600">hello </p>
 
     <h2 class="text-blue-600">enjoy your flight with us </h2>
 
